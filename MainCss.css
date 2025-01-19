@@ -1,0 +1,351 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #fdf3e9;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    width: 40px;
+    margin-right: 10px;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px;
+    background-color: #fdf3e9;
+}
+
+.hero .content {
+    max-width: 50%;
+}
+
+.hero .content h1 {
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.hero .content h1 span {
+    color: #ff5a3c;
+}
+
+.hero .content p {
+    margin: 20px 0;
+    color: #666;
+}
+
+.hero .content .search {
+    display: flex;
+    margin-top: 20px;
+}
+
+.hero .content .search input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px 0 0 4px;
+}
+
+.hero .content .search button {
+    padding: 10px 20px;
+    background-color: #6c4bfb;
+    color: #fff;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.hero .illustration {
+    max-width: 45%;
+}
+
+.hero .illustration img {
+    width: 100%;
+}
+
+/* Features Section */
+.features {
+    background-color: #4b296b;
+    color: #fff;
+    padding: 50px 20px;
+    text-align: center;
+    border-radius: 20px; /* Soft, rounded edges */
+}
+
+.features .feature-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.features .feature-item {
+    max-width: 250px;
+    text-align: center;
+}
+
+.features .feature-item img {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.features .feature-item h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.features .feature-item p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #d6d6d6;
+}
+
+/* Tracks Section */
+.tracks {
+    padding: 60px 20px;
+    background-color: #ffffff; /* White background for the section */
+    text-align: center;
+}
+
+.tracks h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.tracks p {
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+/* Card Container */
+.tracks .cards {
+    display: flex;
+    justify-content: center; /* Center cards */
+    gap: 20px; /* Space between cards */
+    flex-wrap: wrap; /* Wrap for responsiveness */
+}
+
+/* Individual Card Styling */
+.tracks .card {
+    background-color: #ffffff; /* White background */
+    border: 1px solid #eaeaea;
+    border-radius: 12px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Subtle shadow */
+    width: 300px;
+    padding: 20px;
+    text-align: left;
+    position: relative; /* Positioning for button alignment */
+}
+
+/* Image Placeholder */
+.tracks .card img {
+    width: 100%;
+    height: 150px;
+    background-color: #fcf8f0; /* Light beige background */
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Metadata Row */
+.tracks .card .metadata {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+    color: #999;
+}
+
+.tracks .card h4 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #333;
+    margin: 5px 0;
+}
+
+.tracks .card p {
+    font-size: 0.9rem;
+    color: #ff5a3c; /* Orange for course code */
+    margin-bottom: 10px;
+}
+
+/* Additional Details */
+.tracks .card .details {
+    font-size: 0.85rem;
+    color: #777;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    border-top: 1px dashed #ddd;
+    padding-top: 10px;
+}
+
+/* Button Styling */
+.tracks .card button {
+    display: block;
+    width: 100%; /* Full width */
+    background-color: #ff5a3c; /* Orange background */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px; /* Rounded button */
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.tracks .card button:hover {
+    background-color: #e14b2f;
+}
+
+
+/* Empowering Section */
+.empowering {
+    background-color: #fdf3e9;
+    padding: 40px;
+    text-align: center;
+}
+
+.empowering h2 {
+    margin-bottom: 20px;
+}
+
+.empowering-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.empowering-item {
+    text-align: center;
+    max-width: 200px;
+}
+
+.empowering-item img {
+    width: 50px;
+    margin-bottom: 10px;
+}
+
+/* Testimonials Section */
+.students-say {
+    padding: 40px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.students-say h2 {
+    margin-bottom: 10px;
+}
+
+.students-say p {
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.testimonials {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.testimonial {
+    max-width: 250px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial h4 {
+    margin-top: 15px;
+    color: #333;
+}
+
+/* Footer Section */
+footer {
+    background-color: #fdf3e9;
+    padding: 40px;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.footer-section {
+    max-width: 200px;
+}
+
+.footer-section h4 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: #666;
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    color: #666;
+}

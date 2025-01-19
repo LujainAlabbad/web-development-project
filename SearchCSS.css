@@ -1,0 +1,279 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #FFFFFF;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  background-color: #FDF8EE;
+  padding: 20px;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.header ul li a {
+  text-decoration: none;
+  color: #1D1D1D;
+  font-size: 18px;
+}
+
+.header ul li .nav-button {
+  background-color: #4D2C5E;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+/* Search Section */
+.search-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.search-section h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.search-section p {
+  font-size: 18px;
+  color: #8A8A8A;
+  margin-bottom: 30px;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.search-bar input {
+  width: 300px;
+  padding: 10px;
+  border: 1px solid #4D2C5E;
+  border-radius: 25px;
+}
+
+.search-bar button {
+  background-color: #4D2C5E;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+.filters select {
+  padding: 10px;
+  border: 1px solid #4D2C5E;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* Courses Section */
+.courses-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+}
+/* Course Card Container */
+.course-card {
+  width: 300px; /* Adjust card size */
+  height: auto; /* Auto height to adjust to content */
+  background-color: #FFFFFF;
+  border-radius: 14px;
+  box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.1);
+  padding: 20px; /* Space inside the card */
+  display: flex;
+  flex-direction: column; /* Align items vertically */
+  gap: 15px; /* Space between items */
+  text-align: left;
+  margin: 20px; /* Space between cards */
+}
+
+/* Placeholder for Image */
+.course-card .course-image {
+  width: 100%;
+  height: 150px;
+  background-color: #FDF8EE;
+  border-radius: 14px;
+}
+
+/* Course Information */
+.course-card .course-category {
+  font-size: 14px;
+  color: #ACACAC;
+  margin: 5px 0;
+}
+
+.course-card h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+  color: #000;
+}
+
+.course-card .course-code {
+  font-size: 16px;
+  font-weight: 600;
+  color: #FF7426;
+}
+
+/* Course Details Section */
+.course-card .course-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #8A8A8A;
+}
+
+.course-card .course-details i {
+  margin-right: 5px;
+}
+
+/* Feedback Button */
+.course-card .feedback-button {
+  background-color: #FF7426;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  margin-top: auto; /* Push the button to the bottom */
+  transition: all 0.3s ease;
+}
+
+.course-card .feedback-button:hover {
+  background-color: white;
+  color: #FF7426;
+  border: 2px solid #FF7426;
+}
+
+/* Grid Layout for Cards */
+.courses-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  padding: 40px;
+}
+
+
+
+.course-details i {
+  margin-right: 5px;
+}
+
+.feedback-button {
+  background-color: #FF7426;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.feedback-button:hover {
+  background-color: white;
+  color: #FF7426;
+  border: 1px solid #FF7426;
+}
+
+
+/* Footer */
+.footer {
+  background-color: #FDF8EE;
+  padding: 40px 20px;
+}
+
+.footer .container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer .about-section {
+  max-width: 300px;
+  color: #606060;
+  font-size: 16px;
+}
+
+.footer .column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer .column h4 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #00052E;
+}
+
+.footer .column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer .column ul li {
+  margin-bottom: 10px;
+}
+
+.footer .column ul li a {
+  text-decoration: none;
+  color: #606060;
+}
+
+.footer .column ul li a:hover {
+  color: #4D2C5E;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid #B7B7B7;
+  padding-top: 10px;
+  font-size: 16px;
+  color: #606060;
+}
+
+
+@media (max-width: 768px) {
+  .course-card {
+    width: 100%; /* Full width for smaller screens */
+  }
+}
