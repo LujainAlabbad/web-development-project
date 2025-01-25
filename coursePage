@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+   <head>
+    <meta charset="UTF-8">
+    <title>Course Page</title>
+    <style>
+              .courseNum {
+width: 5%;
+height: 10%;
+background: rgba(255, 116, 38, 0.1);
+border-radius: 124px;
+font-family: 'Jost';
+font-style: normal;
+text-transform: capitalize;
+color: #FFA135;
+text-align: center;
+padding: 5%
+margin: 10%;
+       }
+
+              h2 {
+font-family: 'Jost';
+font-style: normal;
+font-weight: 500;
+font-size: 55px;
+line-height: 140%;
+text-transform: capitalize;
+color: rgba(0, 0, 0, 0.79);
+}
+
+       body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #ffffff;
+        }
+        .navbar {
+            background: #FDF8EE;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+position: absolute;
+width: 97.4%;
+height: 15%;
+left: -1px;
+top: -1px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #000;
+            margin: 0 15px;
+        }
+        .navbar .btn {
+background: #5a375c;
+color: #fff;
+padding: 10px 20px;
+border-radius: 20px;
+position: absolute;
+width: 4%;
+height: 5%;
+left: 80%;
+top: 60%;
+text-align: center
+        }
+        .quickAccess {
+position: absolute;
+left: 65%;
+top: 65%;
+        }
+        .container {
+            padding-top: 10%;
+            
+margin: 6%;
+        }
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .rating {
+            color: #ffa500;
+            font-size: 20px;
+        }
+        .grade {
+            background: #68b984;
+            color: #fff;
+            padding: 10px;
+            border-radius: 50%;
+            display: inline-block;
+            font-weight: bold;
+        }
+        .recommendation, .comments {
+            margin-top: 40px;
+        }
+        .box {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+
+        }
+        .footer {
+            background: #f3e8dc;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="quickAccess">
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+        </div>
+        <a href="#" class="btn">Courses</a>
+    </div>
+
+    <div class="container">
+        <div class="courseNum">CS364</div><br>
+<h1>Machine Learning</h1>
+
+
+        <div>
+            <p>Course Difficulty: <span class="rating">★★★★★</span></p>
+            <p>Resources: <span class="rating">★★★★★</span></p>
+            <p>Num. Assignments: <span class="rating">★★★★★</span></p>
+            <p>Projects: <span class="rating">★★★★☆</span></p>
+        </div>
+        <p>Avg. Grade: <span class="grade">B+</span></p>
+        <p>Overall Satisfaction: <span class="rating">★★★★☆</span></p>
+
+        <div class="recommendation">
+            <h3>Recommendation</h3>
+            <div class="box">Slides</div>
+            <div class="box">Suggestions</div>
+        </div>
+
+        <div class="comments">
+            <h3>Comments</h3>
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+        </div>
+    </div>
+
+    <div class="footer">
+        BackStage All Rights Reserved, 2025
+    </div>
+</body>
+</html>
